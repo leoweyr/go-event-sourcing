@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+# [2.0.0](https://github.com/leoweyr/go-event-sourcing/compare/v1.0.0...v2.0.0) (2026-08-01)
+### Refactor
+
+* standardize methods with JPA-derived naming ([82f62fd](https://github.com/leoweyr/go-event-sourcing/commit/82f62fda1c25cbb7c130c18feaf971097c6d51cb)) [@leoweyr](https://github.com/leoweyr)
+
+
+
 # 1.0.0 (2026-06-18)
 ### Features
 

@@ -3,9 +3,9 @@ package aggregateroot
 import (
 	"context"
 
-	eventsourcing "go.leoweyr.com/go-event-sourcing"
-	"go.leoweyr.com/go-event-sourcing/envelope"
-	"go.leoweyr.com/go-event-sourcing/eventstore"
+	eventsourcing "go.leoweyr.com/go-event-sourcing/v2"
+	"go.leoweyr.com/go-event-sourcing/v2/envelope"
+	"go.leoweyr.com/go-event-sourcing/v2/eventstore"
 )
 
 // AggregateRoot provides the common event sourcing infrastructure for all aggregate roots.
@@ -34,7 +34,7 @@ func NewAggregateRoot(requestContext context.Context, applier EventApplier, aggr
 
 	var envelopes []envelope.EventEnvelope
 	var fetchError error
-	envelopes, fetchError = store.GetEventsByAggregateTypeAndAggregateId(requestContext, aggregateType, aggregateId)
+	envelopes, fetchError = store.GetByAggregateTypeAndAggregateIDOrderByAggregateVersionAsc(requestContext, aggregateType, aggregateId)
 
 	if fetchError != nil {
 		return AggregateRoot{}, fetchError

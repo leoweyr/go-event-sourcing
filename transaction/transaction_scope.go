@@ -1,8 +1,8 @@
 package transaction
 
 import (
-	"go.leoweyr.com/go-event-sourcing/eventstore"
-	"go.leoweyr.com/go-event-sourcing/idempotency"
+	"go.leoweyr.com/go-event-sourcing/v2/eventstore"
+	"go.leoweyr.com/go-event-sourcing/v2/idempotency"
 )
 
 // TransactionScope exposes the event store and idempotency ledger bound to a single unit-of-work transaction so a command can read and write them atomically.
