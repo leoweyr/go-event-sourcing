@@ -3,7 +3,7 @@ package eventsourcing
 import (
 	"github.com/google/uuid"
 
-	"go.leoweyr.com/go-event-sourcing/envelope"
+	"go.leoweyr.com/go-event-sourcing/v2/envelope"
 )
 
 // TraceChain threads a causal sequence of event envelopes following the Event Envelope Protocol v1 and accumulates the produced envelopes for atomic batch delivery.

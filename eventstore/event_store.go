@@ -3,17 +3,17 @@ package eventstore
 import (
 	"context"
 
-	"go.leoweyr.com/go-event-sourcing/envelope"
+	"go.leoweyr.com/go-event-sourcing/v2/envelope"
 )
 
 // EventStore defines the persistence contract for reading and writing domain events to the event store.
 type EventStore interface {
-	// InsertEvents persists all domain events from a single trace chain atomically.
-	InsertEvents(context context.Context, envelopes []envelope.EventEnvelope) error
+	// Insert persists all domain events from a single trace chain atomically.
+	Insert(requestContext context.Context, envelopes []envelope.EventEnvelope) error
 
-	// GetEventsByAggregateTypeAndAggregateId retrieves all events for the given aggregate type and identifier, ordered by aggregate version ascending.
-	GetEventsByAggregateTypeAndAggregateId(context context.Context, aggregateType string, aggregateId string) ([]envelope.EventEnvelope, error)
+	// GetByAggregateTypeAndAggregateIDOrderByAggregateVersionAsc retrieves all events for the given aggregate type and identifier, ordered by aggregate version ascending.
+	GetByAggregateTypeAndAggregateIDOrderByAggregateVersionAsc(requestContext context.Context, aggregateType string, aggregateID string) ([]envelope.EventEnvelope, error)
 
-	// GetAggregateIdByEventId retrieves the aggregate identifier for the given event identifier, returning found false when no matching row exists.
-	GetAggregateIdByEventId(context context.Context, eventId string) (string, bool, error)
+	// GetAggregateIDByEventID retrieves the aggregate identifier for the given event identifier, returning found false when no matching record exists.
+	GetAggregateIDByEventID(requestContext context.Context, eventID string) (string, bool, error)
 }
