@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+# [2.1.0](https://github.com/leoweyr/go-event-sourcing/compare/v2.0.0...v2.1.0) (2026-08-01)
+### Features
+
+* expose maximum domain sequence number lookup ([4bb9ef8](https://github.com/leoweyr/go-event-sourcing/commit/4bb9ef81ee83b3e8b83c19fe1d70a8ca6e6f9c6e)) [@leoweyr](https://github.com/leoweyr)
+
+
+
 # [2.0.0](https://github.com/leoweyr/go-event-sourcing/compare/v1.0.0...v2.0.0) (2026-08-01)
 ### Refactor
 
