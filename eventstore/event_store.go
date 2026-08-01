@@ -8,6 +8,9 @@ import (
 
 // EventStore defines the persistence contract for reading and writing domain events to the event store.
 type EventStore interface {
+	// GetMaximumDomainSequenceNumber returns the maximum persisted value of the domain_sequence_number column, or zero when the events table is empty.
+	GetMaximumDomainSequenceNumber(requestContext context.Context) (int64, error)
+
 	// Insert persists all domain events from a single trace chain atomically.
 	Insert(requestContext context.Context, envelopes []envelope.EventEnvelope) error
 
