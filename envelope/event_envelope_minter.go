@@ -35,7 +35,9 @@ func (minter *EventEnvelopeMinter) Mint(
 		return EventEnvelope{}, marshalError
 	}
 
-	var aggregateType string = strings.Split(fact.EventType(), ".")[1]
+	var uniqueEventTypeParts []string = strings.Split(fact.UniqueEventType(), ".")
+	var aggregateType string = uniqueEventTypeParts[1]
+	var eventType string = uniqueEventTypeParts[len(uniqueEventTypeParts)-1]
 
 	var eventId string
 
@@ -52,7 +54,7 @@ func (minter *EventEnvelopeMinter) Mint(
 		OccurredAt:           time.Now().UTC(),
 		AggregateType:        aggregateType,
 		AggregateId:          aggregateId,
-		EventType:            fact.EventType(),
+		EventType:            eventType,
 		PayloadSchemaVersion: fact.PayloadSchemaVersion(),
 		Payload:              payload,
 		AggregateVersion:     aggregateVersion,
