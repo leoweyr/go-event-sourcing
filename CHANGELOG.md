@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+# [3.0.0](https://github.com/leoweyr/go-event-sourcing/compare/v2.2.0...v3.0.0) (2026-08-02)
+### Features
+
+* [**breaking**] support multiple aggregate event types filter ([abbe389](https://github.com/leoweyr/go-event-sourcing/commit/abbe3893c4bf899eb2a7724817de01f4318a10a7)) [@leoweyr](https://github.com/leoweyr)
+
+
+
 # [2.2.0](https://github.com/leoweyr/go-event-sourcing/compare/v2.1.0...v2.2.0) (2026-08-02)
 ### Features
 
