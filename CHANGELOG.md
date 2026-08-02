@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+# [2.2.0](https://github.com/leoweyr/go-event-sourcing/compare/v2.1.0...v2.2.0) (2026-08-02)
+### Features
+
+* support bounded event reads ([1533a9e](https://github.com/leoweyr/go-event-sourcing/commit/1533a9ebf866c9f1d915c28e3f78477ede8660c4)) [@leoweyr](https://github.com/leoweyr)
+
+
+
 # [2.1.0](https://github.com/leoweyr/go-event-sourcing/compare/v2.0.0...v2.1.0) (2026-08-01)
 ### Features
 
