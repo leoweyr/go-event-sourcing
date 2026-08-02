@@ -11,6 +11,16 @@ type EventStore interface {
 	// GetMaximumDomainSequenceNumber returns the maximum persisted value of the domain_sequence_number column, or zero when the events table is empty.
 	GetMaximumDomainSequenceNumber(requestContext context.Context) (int64, error)
 
+	// GetByAggregateTypeAndEventTypeAndDomainSequenceNumberGreaterThanAndDomainSequenceNumberLessThanEqualOrderByDomainSequenceNumberAsc retrieves an ordered bounded event range.
+	GetByAggregateTypeAndEventTypeAndDomainSequenceNumberGreaterThanAndDomainSequenceNumberLessThanEqualOrderByDomainSequenceNumberAsc(
+		executionContext context.Context,
+		aggregateType string,
+		eventType string,
+		domainSequenceNumberLowerBoundExclusive int64,
+		domainSequenceNumberUpperBoundInclusive int64,
+		maximumResultCount int,
+	) ([]envelope.EventEnvelope, error)
+
 	// Insert persists all domain events from a single trace chain atomically.
 	Insert(requestContext context.Context, envelopes []envelope.EventEnvelope) error
 
