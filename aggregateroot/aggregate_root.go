@@ -3,9 +3,9 @@ package aggregateroot
 import (
 	"context"
 
-	eventsourcing "go.leoweyr.com/go-event-sourcing/v2"
-	"go.leoweyr.com/go-event-sourcing/v2/envelope"
-	"go.leoweyr.com/go-event-sourcing/v2/eventstore"
+	eventsourcing "go.leoweyr.com/go-event-sourcing/v3"
+	"go.leoweyr.com/go-event-sourcing/v3/envelope"
+	"go.leoweyr.com/go-event-sourcing/v3/eventstore"
 )
 
 // AggregateRoot provides the common event sourcing infrastructure for all aggregate roots.

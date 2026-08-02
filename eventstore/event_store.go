@@ -3,7 +3,7 @@ package eventstore
 import (
 	"context"
 
-	"go.leoweyr.com/go-event-sourcing/v2/envelope"
+	"go.leoweyr.com/go-event-sourcing/v3/envelope"
 )
 
 // EventStore defines the persistence contract for reading and writing domain events to the event store.
@@ -11,11 +11,10 @@ type EventStore interface {
 	// GetMaximumDomainSequenceNumber returns the maximum persisted value of the domain_sequence_number column, or zero when the events table is empty.
 	GetMaximumDomainSequenceNumber(requestContext context.Context) (int64, error)
 
-	// GetByAggregateTypeAndEventTypeAndDomainSequenceNumberGreaterThanAndDomainSequenceNumberLessThanEqualOrderByDomainSequenceNumberAsc retrieves an ordered bounded event range.
-	GetByAggregateTypeAndEventTypeAndDomainSequenceNumberGreaterThanAndDomainSequenceNumberLessThanEqualOrderByDomainSequenceNumberAsc(
+	// GetByAggregateEventTypesFiltersAndDomainSequenceNumberGreaterThanAndDomainSequenceNumberLessThanEqualOrderByDomainSequenceNumberAsc retrieves events matching any aggregate-event filter condition.
+	GetByAggregateEventTypesFiltersAndDomainSequenceNumberGreaterThanAndDomainSequenceNumberLessThanEqualOrderByDomainSequenceNumberAsc(
 		executionContext context.Context,
-		aggregateType string,
-		eventType string,
+		aggregateEventTypesFilters []AggregateEventTypesFilter,
 		domainSequenceNumberLowerBoundExclusive int64,
 		domainSequenceNumberUpperBoundInclusive int64,
 		maximumResultCount int,
