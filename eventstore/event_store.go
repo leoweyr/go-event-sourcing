@@ -3,7 +3,7 @@ package eventstore
 import (
 	"context"
 
-	"go.leoweyr.com/go-event-sourcing/v3/envelope"
+	"go.leoweyr.com/go-event-sourcing/v4/envelope"
 )
 
 // EventStore defines the persistence contract for reading and writing domain events to the event store.

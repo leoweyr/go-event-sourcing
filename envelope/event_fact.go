@@ -2,8 +2,8 @@ package envelope
 
 // EventFact is the contract a domain event payload must satisfy to be minted into an EventEnvelope.
 type EventFact interface {
-	// EventType returns the discriminator identifying the kind of fact.
-	EventType() string
+	// UniqueEventType returns the discriminator identifying the kind of fact.
+	UniqueEventType() string
 
 	// PayloadSchemaVersion returns the schema version of the serialized payload.
 	PayloadSchemaVersion() int
