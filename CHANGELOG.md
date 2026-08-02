@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+# [4.0.0](https://github.com/leoweyr/go-event-sourcing/compare/v3.0.0...v4.0.0) (2026-08-02)
+### Bug Fixes
+
+* [**breaking**] distinguish unique fact types from envelope event types ([9e361f5](https://github.com/leoweyr/go-event-sourcing/commit/9e361f5e2afb65dc88f49eb9326ac37720ae28cf)) [@leoweyr](https://github.com/leoweyr)
+
+
+
 # [3.0.0](https://github.com/leoweyr/go-event-sourcing/compare/v2.2.0...v3.0.0) (2026-08-02)
 ### Features
 
