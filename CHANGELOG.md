@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file.
 
+# [4.0.1](https://github.com/leoweyr/go-event-sourcing/compare/v4.0.0...v4.0.1) (2026-12-12)
+### DevOps
+
+* upgrade release automation to leoweyr/github-release-workflow v2 ([bc77731](https://github.com/leoweyr/go-event-sourcing/commit/bc77731f2cf28bdff4799408eac6b6334109db0c)) [@leoweyr](https://github.com/leoweyr)
+
+
+### Documentation
+
+* **envelope:** move ordered event watermark guarantee to a dedicated sequencer ([1d71864](https://github.com/leoweyr/go-event-sourcing/commit/1d718642d521d928d01999c43b7650850165859d)) [@leoweyr](https://github.com/leoweyr)
+
+
+
 # [4.0.0](https://github.com/leoweyr/go-event-sourcing/compare/v3.0.0...v4.0.0) (2026-08-02)
 ### Bug Fixes
 
