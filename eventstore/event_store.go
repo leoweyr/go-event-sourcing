@@ -3,21 +3,11 @@ package eventstore
 import (
 	"context"
 
-	"go.leoweyr.com/go-event-sourcing/v4/envelope"
+	"go.leoweyr.com/go-event-sourcing/v5/envelope"
 )
 
 // EventStore defines the persistence contract for reading and writing domain events to the event store.
 type EventStore interface {
-	GetMaximumDomainSequenceNumber(requestContext context.Context) (int64, error)
-
-	GetByAggregateEventTypesFiltersAndDomainSequenceNumberGreaterThanAndDomainSequenceNumberLessThanEqualOrderByDomainSequenceNumberAsc(
-		executionContext context.Context,
-		aggregateEventTypesFilters []AggregateEventTypesFilter,
-		domainSequenceNumberLowerBoundExclusive int64,
-		domainSequenceNumberUpperBoundInclusive int64,
-		maximumResultCount int,
-	) ([]envelope.EventEnvelope, error)
-
 	// Insert persists all domain events from a single trace chain atomically.
 	Insert(requestContext context.Context, envelopes []envelope.EventEnvelope) error
 
