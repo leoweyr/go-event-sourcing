@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+# [5.0.0](https://github.com/leoweyr/go-event-sourcing/compare/v4.0.1...v5.0.0) (2026-12-26)
+### Refactor
+
+* [**breaking**] remove domain sequence read methods ([e8881d3](https://github.com/leoweyr/go-event-sourcing/commit/e8881d3bf9e240e43f7597812f2b50fcef047866)) [@leoweyr](https://github.com/leoweyr)
+
+
+
 # [4.0.1](https://github.com/leoweyr/go-event-sourcing/compare/v4.0.0...v4.0.1) (2026-12-12)
 ### DevOps
 
