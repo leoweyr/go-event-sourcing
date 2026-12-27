@@ -1,4 +1,4 @@
-module go.leoweyr.com/go-event-sourcing/v5
+module go.leoweyr.com/go-event-sourcing/v6
 
 go 1.26.0
 
