@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+# [6.0.0](https://github.com/leoweyr/go-event-sourcing/compare/v5.0.0...v6.0.0) (2026-12-27)
+### Refactor
+
+* [**breaking**] replace boolean persistence status returns with sentinel errors and affected row counts ([4fa5401](https://github.com/leoweyr/go-event-sourcing/commit/4fa5401ce52c41ba4e6c728e4f42b1c2896992a9)) [@leoweyr](https://github.com/leoweyr)
+
+
+
 # [5.0.0](https://github.com/leoweyr/go-event-sourcing/compare/v4.0.1...v5.0.0) (2026-12-26)
 ### Refactor
 
